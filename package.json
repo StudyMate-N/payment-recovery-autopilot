@@ -5,10 +5,14 @@
   "type": "module",
   "scripts": {
     "test": "node --test",
-    "check": "node --check app.js && npm test",
-    "serve": "node scripts/serve.mjs"
+    "check": "node --check app.js && node --check demo-storage.js && npm test",
+    "serve": "node scripts/serve.mjs",
+    "test:e2e": "playwright test"
   },
   "engines": {
     "node": ">=20"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.56.1"
   }
 }
